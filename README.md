@@ -14,17 +14,15 @@ Tenho 18 anos. Sou estudante de **Análise e Desenvolvimento de Sistemas** na Fa
 * **Ferramentas:** VS Code, IntelliJ, Insomnia, Figma, Cloudinary.
 
 ---
-
 ### 📂 Projetos em Destaque
 
-### [[Wade Brasil | CRUD - Sistema De Login - Requisições com Autenticação JWT]](https://github.com/dish987/Site-Wade)
-* Um projeto da faculdade com um cliente real, nosso objetivo é criar um site dinâmico no qual se cria, atualiza e exclui produtos criado no Dashboard Admin.
-* **Destaque:** Sistema de Login, com autenticação JWT e hash, integrado com o PostgreSQL
-* **Funcionalidades:** Painel Administrativo - Gestão Completa de Produtos (CRUD) -  Upload de Imagens Integrado(Envio de imagens diretamente para o Cloudinary).
-* **Segurança e Proteção de Rotas:**
-*   Back-end: Middleware (verificarJWT) que barra requisições de modificação (POST, PUT, DELETE) sem um token válido no cabeçalho Authorization.
-*   Front-end: Verificação de sessão na inicialização do dashboard; se o token não existir ou for inválido, o utilizador é redirecionado ao index.html.
-* **Arquitetura:** API Restful: Separação clara entre rotas públicas (Público geral) e rotas privadas (Apenas para Administradores).
+### [Wade Brasil — Catálogo Dinâmico e Dashboard Administrativo](https://github.com/dish987/Site-Wade)
+Plataforma web full-stack desenvolvida para um cliente real (projeto acadêmico), substituindo atualizações estáticas de vitrines por um painel administrativo com renderização em tempo real nos carrosséis das marcas *BeFarm* e *BlueSafe*.
+
+- **Arquitetura & API RESTful:** Back-end em Node.js e Express com separação estrita entre rotas públicas e privadas, integrado a um banco de dados relacional **PostgreSQL**.
+- **Segurança & Autenticação:** Controle de acesso via **JWT** (*middleware* de verificação nas rotas `POST`, `PUT` e `DELETE`), senhas protegidas com *hashing* e *salt* (**Bcrypt**), bloqueio contra força bruta (**Express-Rate-Limit**) e validação de sessão no cliente.
+- **Funcionalidades & Mídia:** CRUD completo de produtos e administradores, prototipação prévia de UI/UX no **Figma**, upload otimizado de imagens em nuvem (**Cloudinary**) e tratamento visual de erros (*Toasts*) com JavaScript modular.
+- **Stack:** `JavaScript (ES6+)` • `Node.js` • `Express` • `PostgreSQL` • `JWT` • `Bcrypt` • `Cloudinary` • `HTML5/CSS3` • `Figma`
 
 #### [[☕ Villa Do Café | Full-Stack Menu & Inventory]](https://github.com/dish987/Site-Cafe-)
 Um sistema completo para cafeterias que une um cardápio digital dinâmico a um painel administrativo para gestão de estoque.
