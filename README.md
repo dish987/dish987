@@ -6,12 +6,12 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na Faculdade Donaduz
 
 ### 🚀 Tecnologias e Ferramentas
 
-* **Linguagens:** NodeJS, JavaScript, Java.
-* **Front-end:** HTML, CSS, UI/UX, APIs.
-* **Back-end:** Express, Autenticação JWT
-* **Banco de Dados:** SQLite3, PostgreSQL.
+* **Linguagens:** JavaScript, Java, SQL.
+* **Front-end:** HTML5, CSS3, Design Responsivo, Consumo de APIs REST, UI/UX.
+* **Back-end:** Node.js, Express, APIs RESTful, Autenticação JWT, Segurança (Bcrypt).
+* **Banco de Dados:** PostgreSQL, SQLite3, Modelagem Relacional.
 * **Versionamento:** Git, GitHub.
-* **Ferramentas:** VS Code, Insomnia, IntelliJ, Cloudinary.
+* **Ferramentas:** VS Code, IntelliJ, Insomnia, Figma, Cloudinary.
 
 ---
 
