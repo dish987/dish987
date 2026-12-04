@@ -17,7 +17,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na Faculdade Donaduz
 
 ### 📂 Projetos em Destaque
 
-### [Wade Brasil | CRUD - Sistema De Login - Requisições com Autenticação JWT] (https://github.com/dish987/Site-Wade)
+### [[Wade Brasil | CRUD - Sistema De Login - Requisições com Autenticação JWT]](https://github.com/dish987/Site-Wade)
 * Um projeto da faculdade com um cliente real, nosso objetivo é criar um site dinâmico no qual se cria, atualiza e exclui produtos criado no Dashboard Admin.
 * **Destaque:** Sistema de Login, com autenticação JWT e hash, integrado com o PostgreSQL
 * **Funcionalidades:** Painel Administrativo - Gestão Completa de Produtos (CRUD) -  Upload de Imagens Integrado(Envio de imagens diretamente para o Cloudinary).
