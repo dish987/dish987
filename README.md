@@ -24,7 +24,7 @@ Plataforma web full-stack desenvolvida para um cliente real (projeto acadêmico)
 - **Funcionalidades & Mídia:** CRUD completo de produtos e administradores, prototipação prévia de UI/UX no **Figma**, upload otimizado de imagens em nuvem (**Cloudinary**) e tratamento visual de erros (*Toasts*) com JavaScript modular.
 - **Stack:** `JavaScript (ES6+)` • `Node.js` • `Express` • `PostgreSQL` • `JWT` • `Bcrypt` • `Cloudinary` • `HTML5/CSS3` • `Figma`
 
-#### [[☕ Villa Do Café | Full-Stack Menu & Inventory]](https://github.com/dish987/Site-Cafe-)
+#### [☕ Villa Do Café | Full-Stack Menu & Inventory](https://github.com/dish987/Site-Cafe-)
 Um sistema completo para cafeterias que une um cardápio digital dinâmico a um painel administrativo para gestão de estoque.
 * **Destaque:** Implementação de um servidor **Node.js/Express** integrado ao **SQLite3** para persistência de dados.
 * **Funcionalidades:** Dashboard administrativo (CRUD completo), upload de imagens de produtos via **Multer**, controle de estoque em tempo real e cálculo automático de margem de lucro.
