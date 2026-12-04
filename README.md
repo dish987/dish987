@@ -1,6 +1,6 @@
 # Olá, eu sou o João Dorini!
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** na Faculdade Donaduzzi. Focado em aplicações Web
+Tenho 18 anos. Sou estudante de **Análise e Desenvolvimento de Sistemas** na Faculdade Donaduzzi. Focado em aplicações Web
 
 ---
 
